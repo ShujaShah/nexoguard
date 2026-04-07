@@ -1,0 +1,26 @@
+{
+  "name": "nexoguard",
+  "version": "1.0.0",
+  "description": "Next-generation WAF and telemetry agent",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+"scripts": {
+    "build": "tsup && tsc --emitDeclarationOnly",
+    "dev": "tsup --watch"
+  },
+  "keywords": ["waf", "security", "firewall", "telemetry"],
+  "author": "Shuja Shah",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/geoip-lite": "^1.4.4",
+    "@types/node": "^25.5.2",
+    "@types/ua-parser-js": "^0.7.39",
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.2"
+  }
+}
